@@ -76,62 +76,98 @@ console.log(fullName);
 
 //const width = 10 
 
+//=======================================================
 
-
-
-
-const score = 78;
-let mark;
-
-if (score >=90) {
-    mark = 5;
-} else if (score >= 75) {
-    mark =4;
-} else if (score >=60) {
-    mark=3;
-} else {
-    mark=2;
+function greet(name) {
+    return `Привет ${name}`;
 }
 
-console.log(`Баллов: ${score}, оценка ${mark}`)
+console.log(greet('Анна'));
+console.log(greet('Пётр'));
 
-const dayNumber = 3;
-let dayName;
 
-switch (dayNumber) {
-    case 1:
-        dayName = 'понеденльниу';
-        break;
-    case 2:
-            dayName = 'Вт';
-            break;
-    case 3:
-        dayName = 'Ср';
-        break;
-    case 4:
-        dayName = 'Чт';
-        break;
-    case 5:
-        dayName = 'ПТ';
-        break;
-    case 6:
-        dayName = 'Сб';
-        break;
-    case 7:
-        dayName = 'Вс';
-        break;
-    default:
-        dayName = 'Такого дня нет'
+function isEven(number) {
+    return number % 2 ===0;
 }
 
-console.log(`День ${dayNumber}: ${dayName}`);
-
-const isWeekend = dayName === 6 || dayNumber === 7;
-console.log('выходной', isWeekend)
+console.log(isEven(10));
+console.log(isEven(7));
 
 
-for (let i = 1; i <= 10; i++){
-    console.log(`7 x ${i} = ${7 * i}`);
+
+function test() { 
+    const inside = 'внутри'; 
+    console.log(inside); 
+} 
+
+test(); 
+//console.log(inside); 
+
+
+const square = (x) => x*x;
+const celsiusToFahrenheit = (c) => c *9/5+32;
+const addnNumders = (a, b) => a+b;
+
+console.log(square(7));
+console.log(celsiusToFahrenheit(20));
+console.log(addnNumders(2, 3));
+
+
+const subject = ['Мат','Инф','Физ'];
+console.log(subject.length);
+console.log(subject[0]);
+console.log(subject[subject.length -1]);
+
+subject.push('история');
+console.log(subject);
+const removed = subject.pop();
+console.log('Удалили', removed);
+
+
+const numbers = [3, 8, 12, 5, 20, 1];
+const doubled = numbers.map((x) => x*2);
+const big = numbers.filter((x) => x >5);
+console.log(doubled);
+console.log(big);
+console.log(numbers);
+
+
+//==================================
+//саомтсаятельная
+
+
+function analyzeGrades(list) {
+    let count = list.length;
+    
+    let sum = 0;
+    for (let i = 0; i < list.length; i++) {
+      sum = sum + list[i]; 
+    }
+    let average = sum / count;
+
+    let roundedAverage = Math.round(average * 100) / 100;
+    
+    let countTwos = 0;
+    for (let i = 0; i < list.length; i++) {
+      if (list[i] === 2) {
+        countTwos = countTwos + 1;
+      }
+    }
+    
+    console.log("Количество оценок: " + count);
+    console.log("Средний балл: " + roundedAverage);
+    console.log("Количество двоек: " + countTwos);
+  }
+  
+  let myGrades = [5, 4, 3, 5, 2, 4, 5, 3];
+  analyzeGrades(myGrades);
+  
+  
+  
+  
+
+  for (let i = 1; i <= 10; i++){
+    console.log(`9 x ${i} = ${9 * i}`);
 }
 
 const n = 5;
