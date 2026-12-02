@@ -162,20 +162,3 @@ function analyzeGrades(list) {
   let myGrades = [5, 4, 3, 5, 2, 4, 5, 3];
   analyzeGrades(myGrades);
   
-  
-  
-  
-
-  for (let i = 1; i <= 10; i++){
-    console.log(`9 x ${i} = ${9 * i}`);
-}
-
-const n = 5;
-let sum = 0;
-let k = 1;
-while (k <+ n) {
-    sum = sum + k;
-    k = k+1;
-}
-
-console.log(`Сумма чисел от 1 до ${n}: ${sum}`);

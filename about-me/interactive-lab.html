@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Обо мне - Егорова анастасия</title>
+    <script src="js/interactive.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <p>Учебный сайт студента ИС-2к-25</p>
+      <nav aria-label="Главное меню" class="main-nav">
+        <ul>
+          <li><a href="index.html">Обо мне</a></li>
+          <li><a href="hoddy.html">мои увлечения</a></li>
+          <li><a href="colleg.html">мой коллежд</a></li>
+          <li><a href="season.html">Сезон</a></li>
+          <li><a href="samost.html">зима</a></li>
+          <li><a href="schedule.html">Расписание</a></li>
+          <li><a href="application.html">Заявка</a></li>
+          <li><a href="club.html">Клуб Яричин</a></li>
+          <li><a href="styles-chek.html">Стиль</a></li>
+          <li><a href="flex-lab.html">Лаба</a></li>
+          <li><a href="grid-lab.html">ЛАба Grid</a></li>
+          <li><a href="catalog.html">Каталог</a></li>
+          <li><a href="positiob-lab.html">позицианирование</a></li>
+          <li><a href="responsive-lab.html">Адаптивность</a></li>
+          <li><a href="form-style-lab.html">лаба форм</a></li>
+          <li><a href="project.html" aria current="page">Проект</a></li>
+          <li><a href="20paraSamostayatelnaya.html">20 пара самостаятельная</a></li>
+          <li><a href="dom-lab.html">Лба DOM</a></li>
+          <li><a href="samostDom.html">ДОМ самостоятельная</a></li>
+          <li><a href="interactive-lab.html">интерактивные элементы</a></li>
+          <li><a href="events-lab.html">Елемет</a></li>
+
+        </ul>
+      </nav>
+    </header>
+
+    <style>
+        body{
+            font-family: Arial, sans-serif;
+            max-width: 700px;
+            margin: 30px auto;
+            padding: 15px;
+        }
+
+        select {
+            padding: 15px;
+            margin-bottom: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+
+        button{
+            padding: 8px 12px;
+            margin: 5px;
+            cursor: pointer;
+        }
+
+        .completed{
+            text-decoration: line-through;
+            color: gray;
+        }
+
+        .answer{
+            display: none;
+            padding: 10px;
+            background: #edf5ff;
+        }
+
+        .answer.open {
+            display: block;
+        }
+
+        #slider-image {
+            border: 5px solid #ff0000;
+        }
+    </style>
+
+    <h1>Практика Js</h1>
+
+    <section>
+        <h2>1. Создание элемнтов</h2>
+        <div id="container"></div>
+    </section>
+    <section>
+        <h2>2. Список дел</h2>
+        <input id="task-input" type="text" placeholder="Новая задача">
+        <button id="add-task">Добавить</button>
+        <ul id="task-list"></ul>
+    </section>
+    <section>
+        <h2>3. Вопросы и ответы</h2>
+        <button class="question">Что такое HTML?</button>
+        <p class="answer">Язык разметки веб-страниц.</p>
+
+        <button class="question">Что такое CSS?</button>
+        <p class="answer">Язык оформеления веб-страниц.</p>
+
+        <button class="question">Что такое JS?</button>
+        <p class="answer">Язык программирования.</p>
+
+        <button class="question">Что такое DOM?</button>
+        <p class="answer">Это иструмен что бы js мог читать html.</p>
+    </section>
+    <section>
+        <h2>4. Слайдер изображений</h2>
+        <img id="slider-image" src="" alt="Слайд" width="400">
+        <p id="slide-number"></p>
+        <button id="prev-slide">Назад</button>
+        <button id="next-slide">Вперед</button>
+    </section>
+  </body>
+</html>
