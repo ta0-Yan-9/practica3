@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Обо мне - Егорова анастасия</title>
+  </head>
+  <body>
+    <header>
+        <p>Учебный сайт студента ИС-2к-25</p>
+        <nav aria-label="Главное меню" class="main-nav">
+          <ul>
+            <li><a href="index.html">Обо мне</a></li>
+            <li><a href="hoddy.html">мои увлечения</a></li>
+            <li><a href="colleg.html">мой коллежд</a></li>
+            <li><a href="season.html">Сезон</a></li>
+            <li><a href="samost.html">зима</a></li>
+            <li><a href="schedule.html">Расписание</a></li>
+            <li><a href="application.html">Заявка</a></li>
+            <li><a href="club.html">Клуб Яричин</a></li>
+            <li><a href="styles-chek.html">Стиль</a></li>
+            <li><a href="flex-lab.html">Лаба</a></li>
+            <li><a href="grid-lab.html">ЛАба Grid</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="positiob-lab.html">позицианирование</a></li>
+            <li><a href="responsive-lab.html">Адаптивность</a></li>
+            <li><a href="form-style-lab.html">лаба форм</a></li>
+            <li><a href="project.html" aria current="page">Проект</a></li>
+            <li><a href="20paraSamostayatelnaya.html">20 пара самостаятельная</a></li>
+            <li><a href="dom-lab.html">Лба DOM</a></li>
+            <li><a href="samostDom.html">ДОМ самостоятельная</a></li>
+            <li><a href="interactive-lab.html">интерактивные элементы</a></li>
+            <li><a href="events-lab.html">Елемет</a></li>
+            <li><a href="form-lab.html">Форм Лаб</a></li>
+
+          </ul>
+        </nav>
+        <link rel="stylesheet" href="style.css">
+      </header>
+
+    <main>
+        <h1> Заявка на учебный интенсив</h1>
+        <p id="form-help">Поля сщ звездочкой обязательны</p>
+
+        <form class="study-form" action="#" method="post" aria-describedby="form-help">
+            <div class="form-grid">
+                <div class="form-field">
+                    <label for="student-name">Имя и Фамилия*</label>
+                    <input id="student-name" name="student-name" type="text" required autocomplete="name">
+                </div>
+
+                <div class="form-field">
+                    <label for="student-email">Почта*</label>
+                    <input id="student-email" name="student-email" type="email" required autocomplete="email">
+                    <small>Пример: student@gmail.com</small>
+                </div>
+
+                <div class="form-field">
+                    <label for="date">Желаемая дата занятий</label>
+                    <input id="date" name="date" type="date" required />
+                </div>
+
+                <div class="form-field form-field--wide">
+                    <label for="course">Направление *</label>
+                    <select id="course" name="course" required>
+                        <option value="">Выберете направлние</option>
+                        <option value="html">HTML и CSS</option>
+                        <option value="git">Git И gitHub</option>
+                        <option value="projec">Учебный проект</option>
+                    </select>
+                </div>
+
+                <fieldset class="form-field form-field--wide">
+                    <legend>Формат участия</legend>
+                    <label class="choice"><input type="radio" name="format" value="class" checked>В аудитории</label>
+                    <label class="choice"><input type="radio" name="format" value="online">Онлайн</label>
+                </fieldset>
+
+                <fieldset class="form-field form-field--wide">
+                    <legend> Урвень подгтовки</legend>
+                    <label class="choice"><input type="radio" name="levl" value="F" checked>новичок</label>
+                    <label class="choice"><input type="radio" name="levl" value="D">средний</label>
+                    <label class="choice"><input type="radio" name="levl" value="A">хороший</label>
+                    <label class="choice"><input type="radio" name="levl" value="SSS">продвинутый</label>
+                </fieldset>
+
+                <div class="form-field form-field--wide">
+                    <label for="student-name">Коментарий</label>
+                    <textarea id="comment" name="comment" rows="5" maxlength="500"></textarea>
+                </div>
+            </div>
+
+            <label class="choice agreement">
+                <input type="checkbox" name="agreement" required>
+                я проверил введенныйе данные *
+            </label>      
+
+            <label class="choice agreement">
+                <input type="checkbox" name="yvedomlrnia">
+                Получать уведомления
+            </label>
+
+            <div class="form-actions">
+                <button type="submit">отпрвить заявку</button>
+                <button type="diz" disabled>дизлайк</button>
+                <button type="reset" class="button-secondary">отчистить</button>
+            </div>
+        </form>
+    </main>
+
+    <footer class="page-footer">
+        <p>Автор: Егорова Анастасия. Учебная практика УП.09.</p>
+    </footer>
+
+  </body>
+</html>
