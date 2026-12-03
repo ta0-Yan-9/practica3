@@ -1,0 +1,30 @@
+[
+    {
+      "id": 1,
+      "name": "Иван Иванов",
+      "email": "ivan@example.com",
+      "phone": "11111111",
+      "city": "fgfgfg"
+    },
+    {
+      "id": 2,
+      "name": "Анна Смирнова",
+      "email": "anna@example.com",
+      "phone": "2248848",
+      "city": "aaaaaaaaaaa"
+    },
+    {
+      "id": 3,
+      "name": "Петр Сидоров",
+      "email": "petr@example.com",
+      "phone": "14865511",
+      "city": "dsbdjs"
+    },
+    {
+      "id": 4,
+      "name": "Мария Козлова",
+      "email": "maria@example.com",
+      "phone": "1444441",
+      "city": "ererew"
+    }
+  ]

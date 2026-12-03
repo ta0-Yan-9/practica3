@@ -1,0 +1,52 @@
+{
+    "products": [
+      {
+        "id": 1,
+        "title": "Смартфон",
+        "price": 25000,
+        "description": "телефон",
+        "rating": "4.5/5",
+        "img": "photo/i.webp"
+      },
+      {
+        "id": 2,
+        "title": "Ноутбук",
+        "price": 60000,
+        "description": "ffffff",
+        "rating": "1/5",
+        "img": "photo/ава.webp"
+      },
+      {
+        "id": 3,
+        "title": "Наушники",
+        "price": 3000,
+        "description": "пвпывп",
+        "rating": "3/5",
+        "img": "photo/генш.webp"
+      },
+      {
+        "id": 4,
+        "title": "Клавиатура",
+        "price": 4500,
+        "description": "умсроваув",
+        "rating": "4.2/5",
+        "img": "photo/git.PNG"
+      },
+      {
+        "id": 5,
+        "title": "Мышка",
+        "price": 1500,
+        "description": "пппппп",
+        "rating": "5/5",
+        "img": "photo/css.PNG"
+      },
+      {
+        "id": 6,
+        "title": "Монитор",
+        "price": 18000,
+        "description": "счпыцфавп",
+        "rating": "4/5",
+        "img": "photo/зима.webp"
+      }
+    ]
+  }
