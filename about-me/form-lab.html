@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Проверка форм</title>
+    <script src="js/form.js" defer></script>
+</head>
+
+<style>
+    body.dark {
+        background-color: rgb(161, 161, 161);
+        color: #ffffff;
+    }
+
+    button {
+    display: inline-block;
+    padding: 0.75rem 1.5rem;
+    background-color: var(--color-background);
+    color: var(--color-muted);
+    text-decoration: none;
+    border-radius: 0.35rem;
+    font-weight: bold;
+    max-width: 500px;
+}
+</style>
+
+<body>
+
+    <header>
+        <p>Учебный сайт студента ИС-2к-25</p>
+        <nav aria-label="Главное меню" class="main-nav">
+          <ul>
+            <li><a href="index.html">Обо мне</a></li>
+            <li><a href="hoddy.html">мои увлечения</a></li>
+            <li><a href="colleg.html">мой коллежд</a></li>
+            <li><a href="season.html">Сезон</a></li>
+            <li><a href="samost.html">зима</a></li>
+            <li><a href="schedule.html">Расписание</a></li>
+            <li><a href="application.html">Заявка</a></li>
+            <li><a href="club.html">Клуб Яричин</a></li>
+            <li><a href="styles-chek.html">Стиль</a></li>
+            <li><a href="flex-lab.html">Лаба</a></li>
+            <li><a href="grid-lab.html">ЛАба Grid</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="positiob-lab.html">позицианирование</a></li>
+            <li><a href="responsive-lab.html">Адаптивность</a></li>
+            <li><a href="form-style-lab.html">лаба форм</a></li>
+            <li><a href="project.html" aria current="page">Проект</a></li>
+            <li><a href="20paraSamostayatelnaya.html">20 пара самостаятельная</a></li>
+            <li><a href="dom-lab.html">Лба DOM</a></li>
+            <li><a href="samostDom.html">ДОМ самостоятельная</a></li>
+            <li><a href="interactive-lab.html">интерактивные элементы</a></li>
+            <li><a href="events-lab.html">Елемет</a></li>
+            <li><a href="form-lab.html">Форм Лаб</a></li>
+            <li><a href="api-lab.html">Api</a></li>
+            <li><a href="jquery-lab.html">jQuery</a></li>
+          
+
+          </ul>
+        </nav>
+        <link rel="stylesheet" href="style.css">
+      </header>
+
+
+    <h1>Регистрация студента</h1>
+
+    <form id="registration-form" novalidate>
+
+        <label for="student-name">Имя</label>
+        <input type="text" id="student-name">
+
+        <label for="student-group">Группа</label>
+        <input type="text" id="student-group">
+
+        <label for="student-email">Email</label>
+        <input type="email" id="student-email">
+
+        <label for="student-password">Пароль</label>
+        <input type="password" id="student-password">
+
+        <button type="submit">Проверить данные</button>
+    </form>
+
+    <p id="result"></p>
+
+    <h2>Настройки пользователя</h2>
+
+    <button id="save-name">Сохранить имя</button>
+    <button id="show-name">Показать имя</button>
+    <button id="delete-name">Удалить имя</button>
+
+    <p id="saved-result"></p>
+
+    <h2>Группа</h2>
+
+    <button id="save-group">Сохранить Группу</button>
+    <button id="show-group">Показать Группу</button>
+    <button id="delete-group">Удалить Группу</button>
+
+    <p id="saved-result-group"></p>
+
+
+    <h2>Мои Настройки</h2>
+
+    <label for="language">Мой любимый язык програмирования</label>
+    <input type="text" id="language">
+
+    <button id="save-language">Сохранить язык</button>
+    <button id="show-language">Показать язык</button>
+    <button id="delete-language">Удалить язык</button>
+
+    <p id="language-result"></p>
+
+    <h2>Тема оформления</h2>
+    <p id="team"></p>
+
+    <button id="theme-btn">Переключить тему</button>
+
+</body>
+</html>

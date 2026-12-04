@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Практика jQuery</title>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="js/jquery-lab.js" defer></script>
+</head>
+<body>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 650px;
+            margin: 30px auto;
+            padding: 15px;
+        }
+        section{
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin-bottom: 20px;
+        }
+        button, input {
+            padding: 8px;
+            margin: 5px;
+        }
+        #info-box {
+            background: lightblue;
+            padding: 15px;
+        }
+        .card {
+            border: 1px solid #aaa;
+            padding: 10px;
+            margin: 10px 0;
+        }
+    </style>
+    <header>
+        <p>Учебный сайт студента ИС-2к-25</p>
+        <nav aria-label="Главное меню" class="main-nav">
+          <ul>
+            <li><a href="index.html">Обо мне</a></li>
+            <li><a href="hoddy.html">мои увлечения</a></li>
+            <li><a href="colleg.html">мой коллежд</a></li>
+            <li><a href="season.html">Сезон</a></li>
+            <li><a href="samost.html">зима</a></li>
+            <li><a href="schedule.html">Расписание</a></li>
+            <li><a href="application.html">Заявка</a></li>
+            <li><a href="club.html">Клуб Яричин</a></li>
+            <li><a href="styles-chek.html">Стиль</a></li>
+            <li><a href="flex-lab.html">Лаба</a></li>
+            <li><a href="grid-lab.html">ЛАба Grid</a></li>
+            <li><a href="catalog.html">Каталог</a></li>
+            <li><a href="positiob-lab.html">позицианирование</a></li>
+            <li><a href="responsive-lab.html">Адаптивность</a></li>
+            <li><a href="form-style-lab.html">лаба форм</a></li>
+            <li><a href="project.html" aria current="page">Проект</a></li>
+            <li><a href="20paraSamostayatelnaya.html">20 пара самостаятельная</a></li>
+            <li><a href="dom-lab.html">Лба DOM</a></li>
+            <li><a href="samostDom.html">ДОМ самостоятельная</a></li>
+            <li><a href="interactive-lab.html">интерактивные элементы</a></li>
+            <li><a href="events-lab.html">Елемет</a></li>
+            <li><a href="form-lab.html">Форм Лаб</a></li>
+            <li><a href="api-lab.html">Api</a></li>
+            <li><a href="jquery-lab.html">jQuery</a></li>
+          
+
+          </ul>
+        </nav>
+        <link rel="stylesheet" href="style.css">
+      </header>
+
+    <h1 id="title">Изучаем jQuery</h1>
+
+    <section>
+        <h2>Задача 1. Изменение текста</h2>
+        <p id="message">Исходный текст</p>
+        <button id="change-btn">Изменить текст</button>
+    </section>
+
+    <section>
+        <h2>Задача 2. Скрытие блока</h2>
+        <div id="info-box">Этот блок можно скрывать.</div>
+        <button id="hide-btn">Скрыть</button>
+        <button id="show-btn">Показать</button>
+    </section>
+
+    <section>
+        <h2>Задача 3. Приветствие</h2>
+        <input id="name-input" placeholder="Введите имя">
+        <button id="hello-btn">Поздороваться</button>
+        <p id="hello-result"></p>
+    </section>
+
+    <section>
+        <h2>Задача 4. AJAX</h2>
+        <button id="load-btn">Загрузить данные</button>
+        <div id="users"></div>
+    </section>
+
+    <section>
+        <h2>Информация о курсе</h2>
+        <button id="toggle-info-btn">Показать / скрыть</button>
+        
+        <div id="course-info" style="display: none; border: 1px solid #ccc; padding: 10px; margin-top: 10px;">
+            <p><strong>Дисциплина:</strong> 
+                <span id="info-subject"></span></p>
+            <p><strong>Группа:</strong> 
+                <span id="info-group"></span></p>
+            <p><strong>Студент:</strong> 
+                <span id="info-student"></span></p>
+        </div>
+    </section>
+
+</body>
+</html>
+
+
+
+
+
