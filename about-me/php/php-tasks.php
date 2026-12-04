@@ -43,9 +43,9 @@ if ($number % 2 === 0) {
 
 <h2>Задача 2</h2>
 <?php
-$score = 540;
+$score = -50;
 if ($score >= 100) {
-    echo "Неверный балл";
+    echo "Ошибка: баллы от 0 до 100";
 } elseif ($score >= 90) {
     echo "Оценка 5";
 } elseif ($score >= 75) {
@@ -53,7 +53,7 @@ if ($score >= 100) {
 } elseif ($score >= 60) {
     echo "Оценка 3";
 } elseif ($score <= 0) {
-    echo "Неверный балл";
+    echo "Ошибка: баллы от 0 до 100";
 } else {
     echo "Оценка 2";
 }
@@ -163,7 +163,7 @@ echo "сумма оценок: ". $sum;
 
 <?php
 $studen = "Настя";
-$grades = array(5, 4, 3, 4, 5);
+$grades = array(3, 3, 3, 4, 3);
 $i = 0;
 $sum = 0;
 

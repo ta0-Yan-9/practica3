@@ -6,7 +6,7 @@ function getDiscountPrice($total) {
     return $total * 0.9;
 }
 function greet($name) {
-    echo $name;
+    echo "Привет".$name. "!";
 }
 function rectabgleArea($width, $height) {
     return $width * $height;
